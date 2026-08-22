@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding-top: 56px;
+  padding-left: 72px;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 56px;
+  bottom: 0;
+  width: 72px;
+  background: white;
+  border-right: 1px solid #eee;
+  z-index: 100;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding-top: 8px;
+}
+
+/* Sidebar buttons */
+.sidebar-item {
+  width: 64px;
+  height: 74px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+
+  cursor: pointer;
+
+  border-radius: 10px;
+
+  transition: background-color 0.15s ease;
+}
+
+/* Hover effect */
+.sidebar-item:hover {
+  background-color: #f2f2f2;
+}
+
+/* Sidebar icons */
+.sidebar-item img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}

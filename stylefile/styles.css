@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  margin-bottom: 1000px;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #faf9f9;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 14px;
+  row-gap: 30px;
+  margin-top: 30px;
+  margin-left: 43px;
+  padding: 10px;
+}
+
+.thumbnail {
+  width: 100%;
+  display: block;
+}
+
+.thumbnail-row {
+  position: relative;
+}
+
+.video-info {
+  display: flex;
+  margin-top: 8px;
+  padding: 0 6px 12px 6px;
+}
+
+.channel-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.video-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 2px;
+  line-height: 22px;
+}
+
+.channel-name,
+.video-stats {
+  font-size: 14px;
+  color: rgb(96, 96, 96);
+  margin: 0;
+}
+
+.video-timestamp {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  top: auto;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 3px 5px;
+  border-radius: 3px;
+  font: 500 12px Arial, sans-serif;
+  line-height: 1;
+  z-index: 10;
+}
